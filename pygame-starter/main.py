@@ -1,4 +1,5 @@
 
+
 #first run:(cd pygame-starter) then run this in pygame starter:(bash dev.sh) then go to ports and make it public and lastly click the link.
 
 # this file draws a black screen on the browser with a set number of pixels, sets the tick speed, and refreshes the screen. The variables used are: (Width:X pixels,Height:Y pixels,Screen:displays the screen based on width and hight,
@@ -8,7 +9,9 @@ import pygame
 # allows for draw commands
 import crashscreen  
 # shows errors on the game screen and in the terminal
+global features
 from system import features
+# adds fetures from system.py
 
 WIDTH, HEIGHT = 640, 400
 # pixels on the screen
@@ -40,3 +43,5 @@ async def main():
 
 asyncio.run(crashscreen.guard(main))
 
+#dec 1 2026: screen is broken (can't import pygame might be something to do with paygame-starter.apk
+# /posseble fix:(python3 -m pip install pygame)) /not fixed
