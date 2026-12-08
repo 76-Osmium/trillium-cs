@@ -1,4 +1,4 @@
-
+make_code()
 
 #first run:(cd pygame-starter) then run this in pygame starter:(bash dev.sh) then go to ports and make it public and lastly click the link.
 
@@ -43,5 +43,8 @@ async def main():
 
 asyncio.run(crashscreen.guard(main))
 
+
+# /Bug [screen doesn't apear] /not fixed
+
 #dec 1 2026: screen is broken (can't import pygame might be something to do with paygame-starter.apk
-# /posseble fix:(python3 -m pip install pygame)) /not fixed
+
